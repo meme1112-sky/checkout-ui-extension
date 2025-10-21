@@ -1,0 +1,11 @@
+{
+  "welcome": "Welcome to the {{extensionPoint}} extension!",
+  "address_too_long_error": "Delivery address too long - Order cannot be transferred",
+  "address_too_long_warning": "Address fields too long",
+  "address_violations_intro": "The following address fields exceed the maximum of {{maxLength}} characters:",
+  "address_violation_item": "{{fieldName}}: {{currentLength}}/{{maxLength}} characters",
+  "address_shorten_request": "Please shorten the address so the order can be transferred to your ERP system.",
+  "address_shorten_warning": "Please shorten these fields before proceeding.",
+  "field_street": "Street + House Number",
+  "field_additional_info": "Additional Info"
+}

@@ -1,0 +1,11 @@
+{
+  "welcome": "Bienvenue dans l'extension {{extensionPoint}}!",
+  "address_too_long_error": "Adresse de livraison trop longue - Commande ne peut pas être transférée",
+  "address_too_long_warning": "Champs d'adresse trop longs",
+  "address_violations_intro": "Les champs d'adresse suivants dépassent le maximum de {{maxLength}} caractères :",
+  "address_violation_item": "{{fieldName}} : {{currentLength}}/{{maxLength}} caractères",
+  "address_shorten_request": "Veuillez raccourcir l'adresse pour que la commande puisse être transférée vers votre système ERP.",
+  "address_shorten_warning": "Veuillez raccourcir ces champs avant de continuer.",
+  "field_street": "Rue + Numéro de maison",
+  "field_additional_info": "Informations supplémentaires"
+}

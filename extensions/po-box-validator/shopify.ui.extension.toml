@@ -1,0 +1,36 @@
+
+uid = "34e54c0b-b6a5-392d-b538-c38ae42ff2a3561ca0ec"
+type = "checkout_ui_extension"
+name = "po-box-validator"
+
+extension_points = [
+  'Checkout::Dynamic::Render'
+]
+
+capabilities = [
+  'block_progress'
+]
+
+[settings]
+  [[settings.fields]]
+  key = "max_address_length"
+  type = "number_integer"
+  name = "Maximum address length"
+  description = "Maximum number of characters allowed in address fields"
+  default = 50
+  min = 10
+  max = 100
+
+  [[settings.fields]]
+  key = "error_message_title"
+  type = "single_line_text_field"
+  name = "Error message title"
+  description = "Title shown when address is too long"
+  default = "Lieferadresse zu lang - Bestellung kann nicht übertragen werden"
+
+  [[settings.fields]]
+  key = "warning_message_title"
+  type = "single_line_text_field"
+  name = "Warning message title"
+  description = "Title shown when address exceeds limit but checkout can continue"
+  default = "Adressfelder zu lang"

@@ -1,0 +1,11 @@
+{
+  "welcome": "Willkommen bei der {{extensionPoint}} Erweiterung!",
+  "address_too_long_error": "Lieferadresse zu lang - Bestellung kann nicht übertragen werden",
+  "address_too_long_warning": "Adressfelder zu lang",
+  "address_violations_intro": "Die folgenden Adressfelder überschreiten das Maximum von {{maxLength}} Zeichen:",
+  "address_violation_item": "{{fieldName}}: {{currentLength}}/{{maxLength}} Zeichen",
+  "address_shorten_request": "Bitte kürzen Sie die Adresse, damit die Bestellung an Ihr ERP-System übertragen werden kann.",
+  "address_shorten_warning": "Bitte kürzen Sie diese Felder vor dem Fortfahren.",
+  "field_street": "Straße + Hausnummer",
+  "field_additional_info": "Zusätzliche Info"
+}
